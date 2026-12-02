@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/f6b13aacafb04d1d9fe39f29650b64f1/artifacts
+end_time: 1796125800255
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: f6b13aacafb04d1d9fe39f29650b64f1
+run_name: knn_trial
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796125797461
+status: 3
+tags: []
+user_id: Didi5GD
